@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infoabdus34-wq.github.io/free-toolbox/sitemap.xml
