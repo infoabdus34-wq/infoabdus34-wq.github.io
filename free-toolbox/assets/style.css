@@ -1,0 +1,38 @@
+:root{--bg:#f6f7f9;--card:#fff;--ink:#17202a;--muted:#5b6b7a;--brand:#0b6e4f;--brand2:#0a4d8c;--line:#dde3e8;--accent:#e8f4ef;--radius:14px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--brand2);text-decoration:none}a:hover{text-decoration:underline}
+header.site{background:#10231c;color:#fff}header.site .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:14px 16px}
+.logo{font-weight:800;font-size:1.25rem;color:#fff}.logo span{color:#7fd1ae}
+nav.main a{color:#dcefe6;margin-left:14px;font-size:.95rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.hero{padding:38px 0 10px;text-align:center}.hero h1{font-size:2.1rem;margin:.2em 0}.hero p{color:var(--muted);max-width:680px;margin:0 auto}
+.searchbox{max-width:640px;margin:22px auto 6px;position:relative}
+.searchbox input{width:100%;padding:14px 16px;font-size:1.05rem;border:2px solid var(--line);border-radius:12px;background:#fff}
+#search-results{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.14);text-align:left;max-height:380px;overflow:auto;z-index:20}
+#search-results a{display:block;padding:10px 14px;color:var(--ink);border-bottom:1px solid #eef1f4}
+#search-results a small{color:var(--muted);display:block}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 18px;text-align:center}
+.stats b{font-size:1.3rem;display:block;color:var(--brand)}
+section.cat{margin:30px 0}section.cat h2{margin-bottom:4px}section.cat .sub{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.card a{font-weight:650;color:var(--ink)}.card p{color:var(--muted);font-size:.9rem;margin:.35em 0 0}
+.breadcrumb{color:var(--muted);font-size:.9rem;margin:18px 0 6px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:14px 0}
+.field{margin:0 0 14px}.field label{display:block;font-weight:600;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
+.field textarea{min-height:130px;font-family:ui-monospace,Consolas,monospace}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.row{grid-template-columns:1fr}.hero h1{font-size:1.6rem}nav.main{display:none}}
+button.btn{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:1rem;font-weight:700;cursor:pointer}
+button.btn.secondary{background:var(--brand2)}button.btn:hover{filter:brightness(1.08)}
+.result{margin-top:16px;background:var(--accent);border:1px solid #cfe6da;border-radius:12px;padding:14px 16px;white-space:pre-wrap;word-break:break-word}
+.result:empty{display:none}.result .big{font-size:1.5rem;font-weight:800}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}th{background:var(--accent)}
+.ad-slot{border:1.5px dashed #c3ccd4;border-radius:12px;color:var(--muted);text-align:center;padding:22px;margin:20px 0;font-size:.85rem;background:#fbfcfd}
+.related{columns:2;column-gap:28px}@media(max-width:640px){.related{columns:1}}
+footer.site{background:#10231c;color:#cfe0d8;margin-top:44px;padding:26px 0}footer.site a{color:#fff;margin-right:14px}
+canvas.preview,img.preview{max-width:100%;border:1px solid var(--line);border-radius:10px;margin-top:12px}
+.note{color:var(--muted);font-size:.92rem}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+summary{font-weight:650;cursor:pointer}
